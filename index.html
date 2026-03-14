@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoulSeer - A Community of Gifted Psychics</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- WUUNU SNIPPET - DON'T CHANGE THIS (START) -->
+    <script type="module">
+      if (
+        typeof import.meta !== "undefined" &&
+        import.meta.env &&
+        import.meta.env.DEV === true
+      ) {
+        if (!document.getElementById("wuunu-widget-script")) {
+          window.__WUUNU_WS__ =
+            "http://127.0.0.1:63790/?token=b4f9a54806d42454c51c5f58cb6b49df5626f8a7701f8b2d";
+          const s = document.createElement("script");
+          s.id = "wuunu-widget-script";
+          s.src = "https://cdn.jsdelivr.net/npm/@wuunu/widget@0.1.21";
+          s.defer = true;
+          s.crossOrigin = "anonymous";
+          document.head.appendChild(s);
+        }
+      }
+    </script>
+    <!-- WUUNU SNIPPET - DON'T CHANGE THIS (END) -->
+  </body>
+</html>
